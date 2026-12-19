@@ -37,8 +37,7 @@
 ---
 
 ### 💬 Ask Me About  
-- JavaScript  
-- NodeJs
+- ROS 2
 - System Design
 - Cloud
 
@@ -46,14 +45,15 @@
 
 ### 📫 Connect With Me
 <p>
-  <a href="mailto:ssoooomm002@gmail.com">
+  <a href="mailto:somyanpradhan@gmail.com">
     <img 
       width="22" 
       src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png"
       style="vertical-align: middle;"
     />
-    <span style="margin-left: 8px;">ssoooomm002@gmail.com</span>
+    <span style="margin-left: 8px;">somyanpradhan@gmail.com</span>
   </a>
+  · <a href="https://som002.github.io/">Portfolio</a>
 </p>
 
 ---
@@ -61,6 +61,7 @@
 ### 🛠️ Languages & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,babel,bash,bootstrap,c,cpp,css,figma,git,html,js,linux,mysql,postgres,react,sass,webpack,gcp,sqlite" />
+  <a href="https://docs.ros.org/"><img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-22314E?logo=ros&amp;logoColor=white" /></a>
 </p>
 
 ---
