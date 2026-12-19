@@ -7,12 +7,6 @@
   src="https://raw.githubusercontent.com/som002/som002/refs/heads/main/animated_gif_1.gif"
 />
 
-<img 
-  alt="scroll" 
-  width="30%" 
-  align="right" 
-  src="https://raw.githubusercontent.com/som002/som002/refs/heads/main/Pixelated%20Spell%20Scroll_1.png"
-/>
 
 <br><br>
 
@@ -33,6 +27,11 @@
 
 ### 👨‍💻 Projects  
 🔗 https://jsfiddle.net/u/som002/fiddles  
+
+- **Warehouse automation:** Built ROS 2/Nav2 navigation, G1 grasp perception and the ArUco-guided UR10 packing workflow.
+- **Unitree G1 grasping and simulation:** Prototyped tabletop grasping with MoveIt 2 and Inspire Hands. Separately tested GR00T in MuJoCo before running it on a physical G1.
+- **SIH 2024 quadruped:** Led the team that built and demonstrated a compact automated quadruped.
+- **Isaac Lab locomotion:** Trained a quadruped RL policy for walking, strafing and turning in simulation.
 
 ---
 
